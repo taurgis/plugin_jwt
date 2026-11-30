@@ -1,4 +1,7 @@
 # plugin_jwt
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 An implementation of [JSON Web Tokens](https://www.rfc-editor.org/rfc/rfc7519) for Salesforce Commerce Cloud SFRA.
 
 This repo contains two cartridges:
@@ -281,3 +284,9 @@ openssl pkcs12 -export -name jwt-ec-signing-key -inkey tmp/jwt-ec-signing.key.pe
 ## Note
 
 This repository is heavily inspired from node-js repo [jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
+
+## Support
+
+If plugin_jwt saves you some time, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
